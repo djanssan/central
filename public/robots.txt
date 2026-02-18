@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://backyard.lancaster-digital.com
+
+# Sitemaps
+Sitemap: https://backyard.lancaster-digital.com/sitemap.xml

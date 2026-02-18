@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="Group_2527" data-name="Group 2527" width="11.116" height="11.116" viewBox="0 0 11.116 11.116">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="Path_1609" data-name="Path 1609" d="M0-3.259H11.116V-14.375H0Z" transform="translate(0 14.375)" fill="none"></path>
+    </clipPath>
+  </defs>
+  <g id="Group_2526" data-name="Group 2526" transform="translate(0 0)" clip-path="url(#clip-path)">
+    <g id="Group_2525" data-name="Group 2525" transform="translate(0)">
+      <path id="Path_1608" data-name="Path 1608" d="M-1.638-3.259A5.434,5.434,0,0,0,3.891-8.846a5.409,5.409,0,0,0-5.529-5.529A5.434,5.434,0,0,0-7.225-8.846,5.459,5.459,0,0,0-1.638-3.259" transform="translate(7.225 14.375)" fill="#2b2e34"></path>
+    </g>
+  </g>
+</svg>
